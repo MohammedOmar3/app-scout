@@ -1,0 +1,70 @@
+{
+ "mode": "daily",
+ "phase_minutes": {
+  "charts": 6.3,
+  "focus+lookup": 5.7
+ },
+ "partial": true,
+ "category_storefronts_today": [
+  "us",
+  "gb",
+  "sb",
+  "vu",
+  "to",
+  "fm",
+  "pw",
+  "nr",
+  "ec",
+  "bo"
+ ],
+ "feeds": {
+  "grossing/genre": {
+   "ok": 44,
+   "empty": 0,
+   "skipped": 176
+  },
+  "free/genre": {
+   "ok": 44,
+   "empty": 0,
+   "skipped": 176
+  },
+  "free": {
+   "ok": 132,
+   "empty": 32,
+   "skipped": 10
+  },
+  "paid": {
+   "ok": 135,
+   "empty": 28,
+   "skipped": 11
+  },
+  "grossing": {
+   "ok": 128,
+   "empty": 35,
+   "skipped": 11
+  }
+ },
+ "unique_chart_apps": 14571,
+ "carried_candidates": 1998,
+ "requests": 712,
+ "failures": 92,
+ "http_status": {
+  "chart-legacy 200": 486,
+  "chart-legacy 403": 92,
+  "focus-islamic 200": 65,
+  "lookup 200": 69,
+  "lookup skipped-deadline": 23
+ },
+ "date": "2026-12-19",
+ "eligible_candidates": 8086,
+ "queued": 250,
+ "shards": 3,
+ "plan_minutes": 12.0,
+ "log": [
+  "[00:25:12] charts: 962 feeds, 13672 unique apps, category storefronts today: us,gb,sb,vu,to,fm,pw,nr,ec,bo",
+  "[00:25:12] charts: stopped early (time budget or 403 breaker) - continuing with what we have",
+  "[00:27:53] focus 'islamic': 956 apps found by search",
+  "[00:30:53] lookup: 2190 needed, 399 not in US store, cache size 52722",
+  "[00:30:53] plan: 8086 candidates (1998 carried over), queue 250 (40 focus)"
+ ]
+}
