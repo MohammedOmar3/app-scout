@@ -1,0 +1,4296 @@
+[
+ {
+  "id": "319881193",
+  "name": "Grindr - Gay Dating & Chat",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 778,
+  "hist": {
+   "1": 525,
+   "2": 96,
+   "3": 32,
+   "4": 27,
+   "5": 98
+  },
+  "low_new": 363,
+  "low_total": 745,
+  "low_share": 0.798
+ },
+ {
+  "id": "462638897",
+  "name": "Google Health (Fitbit)",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 797,
+  "hist": {
+   "1": 412,
+   "2": 130,
+   "3": 108,
+   "4": 70,
+   "5": 77
+  },
+  "low_new": 363,
+  "low_total": 800,
+  "low_share": 0.68
+ },
+ {
+  "id": "1149994032",
+  "name": "Facetune: Photo & Video Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 756,
+  "hist": {
+   "1": 510,
+   "2": 82,
+   "3": 48,
+   "4": 32,
+   "5": 84
+  },
+  "low_new": 309,
+  "low_total": 373,
+  "low_share": 0.783
+ },
+ {
+  "id": "443904275",
+  "name": "LINE",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 781,
+  "hist": {
+   "1": 466,
+   "2": 75,
+   "3": 71,
+   "4": 56,
+   "5": 113
+  },
+  "low_new": 303,
+  "low_total": 800,
+  "low_share": 0.693
+ },
+ {
+  "id": "972558973",
+  "name": "Azar: Video Chat, Meet Friends",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 683,
+  "hist": {
+   "1": 446,
+   "2": 39,
+   "3": 34,
+   "4": 44,
+   "5": 120
+  },
+  "low_new": 286,
+  "low_total": 557,
+  "low_share": 0.71
+ },
+ {
+  "id": "401626263",
+  "name": "Airbnb",
+  "genre": "Travel",
+  "focus": [],
+  "fetched": 712,
+  "hist": {
+   "1": 491,
+   "2": 41,
+   "3": 35,
+   "4": 31,
+   "5": 114
+  },
+  "low_new": 281,
+  "low_total": 577,
+  "low_share": 0.747
+ },
+ {
+  "id": "6758667154",
+  "name": "VibeShort: AI Short Dramas",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 663,
+  "hist": {
+   "1": 231,
+   "2": 49,
+   "3": 41,
+   "4": 39,
+   "5": 303
+  },
+  "low_new": 280,
+  "low_total": 350,
+  "low_share": 0.422
+ },
+ {
+  "id": "6745260515",
+  "name": "Shortical - Stream Dramas & TV",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 470,
+  "hist": {
+   "1": 243,
+   "2": 39,
+   "3": 29,
+   "4": 13,
+   "5": 146
+  },
+  "low_new": 279,
+  "low_total": 414,
+  "low_share": 0.6
+ },
+ {
+  "id": "1500855883",
+  "name": "CapCut: Video & Photo Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 799,
+  "hist": {
+   "1": 349,
+   "2": 88,
+   "3": 113,
+   "4": 89,
+   "5": 160
+  },
+  "low_new": 277,
+  "low_total": 800,
+  "low_share": 0.547
+ },
+ {
+  "id": "1269038866",
+  "name": "noon Shopping, Food, Grocery",
+  "genre": "Shopping",
+  "focus": [],
+  "fetched": 660,
+  "hist": {
+   "1": 407,
+   "2": 36,
+   "3": 31,
+   "4": 28,
+   "5": 158
+  },
+  "low_new": 269,
+  "low_total": 437,
+  "low_share": 0.671
+ },
+ {
+  "id": "1644042837",
+  "name": "Hypic - Photo Editor & AI Art",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 598,
+  "hist": {
+   "1": 224,
+   "2": 42,
+   "3": 29,
+   "4": 48,
+   "5": 255
+  },
+  "low_new": 227,
+  "low_total": 800,
+  "low_share": 0.445
+ },
+ {
+  "id": "6745781406",
+  "name": "ReelMe: AI Photo & Video",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 252,
+  "hist": {
+   "1": 210,
+   "2": 17,
+   "3": 7,
+   "4": 7,
+   "5": 11
+  },
+  "low_new": 223,
+  "low_total": 232,
+  "low_share": 0.901
+ },
+ {
+  "id": "690661663",
+  "name": "PURE: Open-Minded Dating App",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 632,
+  "hist": {
+   "1": 312,
+   "2": 65,
+   "3": 44,
+   "4": 49,
+   "5": 162
+  },
+  "low_new": 216,
+  "low_total": 779,
+  "low_share": 0.597
+ },
+ {
+  "id": "1150085200",
+  "name": "Google Family Link",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 623,
+  "hist": {
+   "1": 276,
+   "2": 53,
+   "3": 72,
+   "4": 66,
+   "5": 156
+  },
+  "low_new": 216,
+  "low_total": 240,
+  "low_share": 0.528
+ },
+ {
+  "id": "1636235979",
+  "name": "ReelShort - Stream Drama & TV",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 731,
+  "hist": {
+   "1": 264,
+   "2": 63,
+   "3": 65,
+   "4": 70,
+   "5": 269
+  },
+  "low_new": 211,
+  "low_total": 702,
+  "low_share": 0.447
+ },
+ {
+  "id": "1010631459",
+  "name": "Getcontact: Spam Caller ID",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 662,
+  "hist": {
+   "1": 440,
+   "2": 26,
+   "3": 24,
+   "4": 26,
+   "5": 146
+  },
+  "low_new": 211,
+  "low_total": 338,
+  "low_share": 0.704
+ },
+ {
+  "id": "1531467766",
+  "name": "ViX: TV, Sports and News",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 592,
+  "hist": {
+   "1": 315,
+   "2": 96,
+   "3": 90,
+   "4": 41,
+   "5": 50
+  },
+  "low_new": 209,
+  "low_total": 309,
+  "low_share": 0.694
+ },
+ {
+  "id": "1340650234",
+  "name": "Paramount+",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 713,
+  "hist": {
+   "1": 351,
+   "2": 88,
+   "3": 70,
+   "4": 51,
+   "5": 153
+  },
+  "low_new": 205,
+  "low_total": 344,
+  "low_share": 0.616
+ },
+ {
+  "id": "835599320",
+  "name": "TikTok - Videos, Music & LIVE",
+  "genre": "Entertainment",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 744,
+  "hist": {
+   "1": 291,
+   "2": 48,
+   "3": 70,
+   "4": 77,
+   "5": 258
+  },
+  "low_new": 204,
+  "low_total": 800,
+  "low_share": 0.456
+ },
+ {
+  "id": "495369748",
+  "name": "Steam Mobile",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 648,
+  "hist": {
+   "1": 355,
+   "2": 71,
+   "3": 55,
+   "4": 50,
+   "5": 117
+  },
+  "low_new": 201,
+  "low_total": 311,
+  "low_share": 0.657
+ },
+ {
+  "id": "1391782046",
+  "name": "Surfshark VPN: Fast & Private",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 665,
+  "hist": {
+   "1": 254,
+   "2": 80,
+   "3": 74,
+   "4": 40,
+   "5": 217
+  },
+  "low_new": 199,
+  "low_total": 407,
+  "low_share": 0.502
+ },
+ {
+  "id": "1164088669",
+  "name": "القرآن الكريم كاملا دون انترنت",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 604,
+  "hist": {
+   "1": 243,
+   "2": 49,
+   "3": 66,
+   "4": 83,
+   "5": 163
+  },
+  "low_new": 197,
+  "low_total": 385,
+  "low_share": 0.483
+ },
+ {
+  "id": "1454213029",
+  "name": "WeWard - Walking Rewards App",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 584,
+  "hist": {
+   "1": 196,
+   "2": 53,
+   "3": 68,
+   "4": 43,
+   "5": 224
+  },
+  "low_new": 197,
+  "low_total": 630,
+  "low_share": 0.426
+ },
+ {
+  "id": "6450840109",
+  "name": "Liven: AI Life Coach",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 388,
+  "hist": {
+   "1": 232,
+   "2": 32,
+   "3": 19,
+   "4": 19,
+   "5": 86
+  },
+  "low_new": 197,
+  "low_total": 255,
+  "low_share": 0.68
+ },
+ {
+  "id": "6514312894",
+  "name": "FlickReels - AI Story & Drama",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 419,
+  "hist": {
+   "1": 259,
+   "2": 45,
+   "3": 32,
+   "4": 21,
+   "5": 62
+  },
+  "low_new": 194,
+  "low_total": 312,
+  "low_share": 0.726
+ },
+ {
+  "id": "1589399089",
+  "name": "WePlay Lite (ويبلاي)",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 764,
+  "hist": {
+   "1": 329,
+   "2": 31,
+   "3": 54,
+   "4": 64,
+   "5": 286
+  },
+  "low_new": 193,
+  "low_total": 480,
+  "low_share": 0.471
+ },
+ {
+  "id": "1493500777",
+  "name": "Mi Fitness (Xiaomi Wear Lite)",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 735,
+  "hist": {
+   "1": 212,
+   "2": 79,
+   "3": 92,
+   "4": 114,
+   "5": 238
+  },
+  "low_new": 185,
+  "low_total": 185,
+  "low_share": 0.396
+ },
+ {
+  "id": "286906691",
+  "name": "Lifesum: AI Calorie Counter",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 661,
+  "hist": {
+   "1": 215,
+   "2": 104,
+   "3": 77,
+   "4": 85,
+   "5": 180
+  },
+  "low_new": 182,
+  "low_total": 279,
+  "low_share": 0.483
+ },
+ {
+  "id": "1510944943",
+  "name": "Cleanup: Phone Storage Cleaner",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 652,
+  "hist": {
+   "1": 220,
+   "2": 43,
+   "3": 39,
+   "4": 57,
+   "5": 293
+  },
+  "low_new": 177,
+  "low_total": 564,
+  "low_share": 0.403
+ },
+ {
+  "id": "1539090879",
+  "name": "TV Remote - Universal Control",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 395,
+  "hist": {
+   "1": 238,
+   "2": 24,
+   "3": 26,
+   "4": 24,
+   "5": 83
+  },
+  "low_new": 170,
+  "low_total": 499,
+  "low_share": 0.663
+ },
+ {
+  "id": "1558240027",
+  "name": "Meta AI",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 666,
+  "hist": {
+   "1": 184,
+   "2": 45,
+   "3": 44,
+   "4": 43,
+   "5": 350
+  },
+  "low_new": 169,
+  "low_total": 461,
+  "low_share": 0.344
+ },
+ {
+  "id": "477537958",
+  "name": "Microsoft OneDrive",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 606,
+  "hist": {
+   "1": 273,
+   "2": 78,
+   "3": 63,
+   "4": 58,
+   "5": 134
+  },
+  "low_new": 167,
+  "low_total": 306,
+  "low_share": 0.579
+ },
+ {
+  "id": "6670430706",
+  "name": "DramaWave - Dramas & Reels",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 687,
+  "hist": {
+   "1": 154,
+   "2": 36,
+   "3": 35,
+   "4": 46,
+   "5": 416
+  },
+  "low_new": 166,
+  "low_total": 450,
+  "low_share": 0.277
+ },
+ {
+  "id": "573328837",
+  "name": "HER:Lesbian&Queer LGBTQ Dating",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 384,
+  "hist": {
+   "1": 189,
+   "2": 51,
+   "3": 55,
+   "4": 34,
+   "5": 55
+  },
+  "low_new": 160,
+  "low_total": 281,
+  "low_share": 0.625
+ },
+ {
+  "id": "414478124",
+  "name": "WeChat",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 642,
+  "hist": {
+   "1": 292,
+   "2": 56,
+   "3": 61,
+   "4": 73,
+   "5": 160
+  },
+  "low_new": 159,
+  "low_total": 747,
+  "low_share": 0.542
+ },
+ {
+  "id": "1455009060",
+  "name": "Photoroom: AI Photo & Video",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 581,
+  "hist": {
+   "1": 196,
+   "2": 38,
+   "3": 45,
+   "4": 29,
+   "5": 273
+  },
+  "low_new": 156,
+  "low_total": 251,
+  "low_share": 0.403
+ },
+ {
+  "id": "458272450",
+  "name": "eharmony: dating & real love",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 377,
+  "hist": {
+   "1": 301,
+   "2": 36,
+   "3": 7,
+   "4": 9,
+   "5": 24
+  },
+  "low_new": 148,
+  "low_total": 196,
+  "low_share": 0.894
+ },
+ {
+  "id": "1671705818",
+  "name": "Character AI: Chat, Talk, Text",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 401,
+  "hist": {
+   "1": 129,
+   "2": 44,
+   "3": 66,
+   "4": 69,
+   "5": 93
+  },
+  "low_new": 148,
+  "low_total": 800,
+  "low_share": 0.431
+ },
+ {
+  "id": "284793089",
+  "name": "British Airways",
+  "genre": "Travel",
+  "focus": [],
+  "fetched": 397,
+  "hist": {
+   "1": 215,
+   "2": 47,
+   "3": 31,
+   "4": 15,
+   "5": 89
+  },
+  "low_new": 147,
+  "low_total": 382,
+  "low_share": 0.66
+ },
+ {
+  "id": "292738169",
+  "name": "Deezer: Music Player, Podcast",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 772,
+  "hist": {
+   "1": 146,
+   "2": 75,
+   "3": 100,
+   "4": 119,
+   "5": 332
+  },
+  "low_new": 143,
+  "low_total": 205,
+  "low_share": 0.286
+ },
+ {
+  "id": "994041762",
+  "name": "JBL Portable",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 565,
+  "hist": {
+   "1": 257,
+   "2": 46,
+   "3": 60,
+   "4": 51,
+   "5": 151
+  },
+  "low_new": 143,
+  "low_total": 143,
+  "low_share": 0.536
+ },
+ {
+  "id": "373493387",
+  "name": "AnkiMobile Flashcards",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 528,
+  "hist": {
+   "1": 160,
+   "2": 50,
+   "3": 48,
+   "4": 65,
+   "5": 205
+  },
+  "low_new": 140,
+  "low_total": 214,
+  "low_share": 0.398
+ },
+ {
+  "id": "1658377526",
+  "name": "Chatbot AI Assistant - Genie",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 427,
+  "hist": {
+   "1": 164,
+   "2": 23,
+   "3": 26,
+   "4": 34,
+   "5": 180
+  },
+  "low_new": 136,
+  "low_total": 202,
+  "low_share": 0.438
+ },
+ {
+  "id": "6471257645",
+  "name": "Screen Mirroring App: Smart TV",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 382,
+  "hist": {
+   "1": 296,
+   "2": 10,
+   "3": 10,
+   "4": 6,
+   "5": 60
+  },
+  "low_new": 127,
+  "low_total": 154,
+  "low_share": 0.801
+ },
+ {
+  "id": "602321016",
+  "name": "Sportsnet",
+  "genre": "Sports",
+  "focus": [],
+  "fetched": 196,
+  "hist": {
+   "1": 173,
+   "2": 14,
+   "3": 4,
+   "4": 1,
+   "5": 4
+  },
+  "low_new": 126,
+  "low_total": 184,
+  "low_share": 0.954
+ },
+ {
+  "id": "1591238748",
+  "name": "Universal Remote TV Control",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 532,
+  "hist": {
+   "1": 327,
+   "2": 35,
+   "3": 23,
+   "4": 28,
+   "5": 119
+  },
+  "low_new": 126,
+  "low_total": 180,
+  "low_share": 0.68
+ },
+ {
+  "id": "1437005085",
+  "name": "Proton VPN: Fast & Secure",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 588,
+  "hist": {
+   "1": 146,
+   "2": 57,
+   "3": 65,
+   "4": 71,
+   "5": 249
+  },
+  "low_new": 125,
+  "low_total": 369,
+  "low_share": 0.345
+ },
+ {
+  "id": "1057991212",
+  "name": "RTL+",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 432,
+  "hist": {
+   "1": 215,
+   "2": 50,
+   "3": 36,
+   "4": 30,
+   "5": 101
+  },
+  "low_new": 124,
+  "low_total": 159,
+  "low_share": 0.613
+ },
+ {
+  "id": "362057947",
+  "name": "KakaoTalk : Messenger",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 527,
+  "hist": {
+   "1": 200,
+   "2": 39,
+   "3": 46,
+   "4": 41,
+   "5": 201
+  },
+  "low_new": 123,
+  "low_total": 671,
+  "low_share": 0.454
+ },
+ {
+  "id": "1200778841",
+  "name": "EWA: Learn Languages",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 370,
+  "hist": {
+   "1": 136,
+   "2": 26,
+   "3": 37,
+   "4": 37,
+   "5": 134
+  },
+  "low_new": 123,
+  "low_total": 164,
+  "low_share": 0.438
+ },
+ {
+  "id": "910944079",
+  "name": "AlKhattaba - Muslim Marriage",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 350,
+  "hist": {
+   "1": 230,
+   "2": 25,
+   "3": 12,
+   "4": 11,
+   "5": 72
+  },
+  "low_new": 121,
+  "low_total": 171,
+  "low_share": 0.729
+ },
+ {
+  "id": "1278474169",
+  "name": "Norton 360 Mobile Security VPN",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 391,
+  "hist": {
+   "1": 158,
+   "2": 68,
+   "3": 52,
+   "4": 23,
+   "5": 90
+  },
+  "low_new": 111,
+  "low_total": 192,
+  "low_share": 0.578
+ },
+ {
+  "id": "957215308",
+  "name": "Raya",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 348,
+  "hist": {
+   "1": 218,
+   "2": 57,
+   "3": 32,
+   "4": 12,
+   "5": 29
+  },
+  "low_new": 109,
+  "low_total": 160,
+  "low_share": 0.79
+ },
+ {
+  "id": "1571274697",
+  "name": "Kismia - Dating App & Chat",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 485,
+  "hist": {
+   "1": 209,
+   "2": 22,
+   "3": 20,
+   "4": 27,
+   "5": 207
+  },
+  "low_new": 109,
+  "low_total": 127,
+  "low_share": 0.476
+ },
+ {
+  "id": "768469908",
+  "name": "YouCam Perfect:AI Photo Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 449,
+  "hist": {
+   "1": 164,
+   "2": 38,
+   "3": 23,
+   "4": 37,
+   "5": 187
+  },
+  "low_new": 108,
+  "low_total": 166,
+  "low_share": 0.45
+ },
+ {
+  "id": "509987785",
+  "name": "Photo Collage Maker PicJointer",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 346,
+  "hist": {
+   "1": 218,
+   "2": 10,
+   "3": 16,
+   "4": 10,
+   "5": 92
+  },
+  "low_new": 107,
+  "low_total": 145,
+  "low_share": 0.659
+ },
+ {
+  "id": "1564657118",
+  "name": "ArtWorkout: Learn How to Draw",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 393,
+  "hist": {
+   "1": 86,
+   "2": 46,
+   "3": 68,
+   "4": 62,
+   "5": 131
+  },
+  "low_new": 107,
+  "low_total": 303,
+  "low_share": 0.336
+ },
+ {
+  "id": "6448330325",
+  "name": "AI Cleaner: Clean Up Storage",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 383,
+  "hist": {
+   "1": 195,
+   "2": 21,
+   "3": 29,
+   "4": 12,
+   "5": 126
+  },
+  "low_new": 103,
+  "low_total": 122,
+  "low_share": 0.564
+ },
+ {
+  "id": "1434518367",
+  "name": "Kayo Sports",
+  "genre": "Sports",
+  "focus": [],
+  "fetched": 197,
+  "hist": {
+   "1": 131,
+   "2": 32,
+   "3": 19,
+   "4": 9,
+   "5": 6
+  },
+  "low_new": 103,
+  "low_total": 181,
+  "low_share": 0.827
+ },
+ {
+  "id": "874425722",
+  "name": "Sago Mini World: Kids Games",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 379,
+  "hist": {
+   "1": 96,
+   "2": 32,
+   "3": 41,
+   "4": 57,
+   "5": 153
+  },
+  "low_new": 103,
+  "low_total": 132,
+  "low_share": 0.338
+ },
+ {
+  "id": "6446202561",
+  "name": "KICK - Live Streaming",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 505,
+  "hist": {
+   "1": 154,
+   "2": 42,
+   "3": 55,
+   "4": 48,
+   "5": 206
+  },
+  "low_new": 102,
+  "low_total": 351,
+  "low_share": 0.388
+ },
+ {
+  "id": "1084540807",
+  "name": "Vocabulary - Learn words daily",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 361,
+  "hist": {
+   "1": 82,
+   "2": 45,
+   "3": 54,
+   "4": 65,
+   "5": 115
+  },
+  "low_new": 102,
+  "low_total": 155,
+  "low_share": 0.352
+ },
+ {
+  "id": "1667518571",
+  "name": "AI Chat Assistant – ChatNow",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 296,
+  "hist": {
+   "1": 131,
+   "2": 23,
+   "3": 22,
+   "4": 18,
+   "5": 102
+  },
+  "low_new": 102,
+  "low_total": 153,
+  "low_share": 0.52
+ },
+ {
+  "id": "1348676585",
+  "name": "Wallcraft – Wallpapers, live",
+  "genre": "Graphics & Design",
+  "focus": [],
+  "fetched": 378,
+  "hist": {
+   "1": 155,
+   "2": 21,
+   "3": 35,
+   "4": 38,
+   "5": 129
+  },
+  "low_new": 100,
+  "low_total": 136,
+  "low_share": 0.466
+ },
+ {
+  "id": "6471026798",
+  "name": "Umax - Become Hot",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 318,
+  "hist": {
+   "1": 227,
+   "2": 24,
+   "3": 11,
+   "4": 6,
+   "5": 50
+  },
+  "low_new": 98,
+  "low_total": 100,
+  "low_share": 0.789
+ },
+ {
+  "id": "910416536",
+  "name": "Finder for Fitbit ++",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 315,
+  "hist": {
+   "1": 159,
+   "2": 19,
+   "3": 13,
+   "4": 19,
+   "5": 105
+  },
+  "low_new": 97,
+  "low_total": 97,
+  "low_share": 0.565
+ },
+ {
+  "id": "862390640",
+  "name": "OSN+",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 548,
+  "hist": {
+   "1": 205,
+   "2": 76,
+   "3": 76,
+   "4": 66,
+   "5": 125
+  },
+  "low_new": 97,
+  "low_total": 99,
+  "low_share": 0.513
+ },
+ {
+  "id": "1138066420",
+  "name": "SleepWatch - Top Sleep Tracker",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 340,
+  "hist": {
+   "1": 116,
+   "2": 48,
+   "3": 53,
+   "4": 37,
+   "5": 86
+  },
+  "low_new": 96,
+  "low_total": 109,
+  "low_share": 0.482
+ },
+ {
+  "id": "6737417022",
+  "name": "Pose: AI Photo Video Generator",
+  "genre": "Graphics & Design",
+  "focus": [],
+  "fetched": 396,
+  "hist": {
+   "1": 88,
+   "2": 26,
+   "3": 29,
+   "4": 47,
+   "5": 206
+  },
+  "low_new": 95,
+  "low_total": 95,
+  "low_share": 0.288
+ },
+ {
+  "id": "588937297",
+  "name": "Dingtone: Phone Calls + Texts",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 438,
+  "hist": {
+   "1": 210,
+   "2": 38,
+   "3": 31,
+   "4": 29,
+   "5": 130
+  },
+  "low_new": 94,
+  "low_total": 95,
+  "low_share": 0.566
+ },
+ {
+  "id": "409625068",
+  "name": "Instant Heart Rate: HR Monitor",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 343,
+  "hist": {
+   "1": 158,
+   "2": 23,
+   "3": 17,
+   "4": 14,
+   "5": 131
+  },
+  "low_new": 93,
+  "low_total": 98,
+  "low_share": 0.528
+ },
+ {
+  "id": "6477549878",
+  "name": "Tolan: Your Friendly Guide",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 335,
+  "hist": {
+   "1": 77,
+   "2": 24,
+   "3": 25,
+   "4": 37,
+   "5": 172
+  },
+  "low_new": 93,
+  "low_total": 256,
+  "low_share": 0.301
+ },
+ {
+  "id": "1264782561",
+  "name": "Co–Star Personalized Astrology",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 340,
+  "hist": {
+   "1": 108,
+   "2": 35,
+   "3": 29,
+   "4": 27,
+   "5": 141
+  },
+  "low_new": 92,
+  "low_total": 133,
+  "low_share": 0.421
+ },
+ {
+  "id": "743843090",
+  "name": "Athan Pro: Muslim Prayer Times",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 688,
+  "hist": {
+   "1": 102,
+   "2": 33,
+   "3": 43,
+   "4": 58,
+   "5": 452
+  },
+  "low_new": 90,
+  "low_total": 136,
+  "low_share": 0.196
+ },
+ {
+  "id": "959883039",
+  "name": "Yousician: Learn Guitar & More",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 391,
+  "hist": {
+   "1": 91,
+   "2": 39,
+   "3": 73,
+   "4": 62,
+   "5": 126
+  },
+  "low_new": 89,
+  "low_total": 106,
+  "low_share": 0.332
+ },
+ {
+  "id": "945241274",
+  "name": "FOD ドラマやアニメなどテレビの動画が見放題！見逃し配信も",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 189,
+  "hist": {
+   "1": 115,
+   "2": 25,
+   "3": 18,
+   "4": 8,
+   "5": 23
+  },
+  "low_new": 86,
+  "low_total": 112,
+  "low_share": 0.741
+ },
+ {
+  "id": "1484048379",
+  "name": "腾讯会议-多人实时视频会议软件",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 200,
+  "hist": {
+   "1": 112,
+   "2": 11,
+   "3": 13,
+   "4": 8,
+   "5": 56
+  },
+  "low_new": 86,
+  "low_total": 130,
+  "low_share": 0.615
+ },
+ {
+  "id": "1431720653",
+  "name": "DJI Mimo",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 682,
+  "hist": {
+   "1": 112,
+   "2": 68,
+   "3": 71,
+   "4": 51,
+   "5": 380
+  },
+  "low_new": 85,
+  "low_total": 85,
+  "low_share": 0.264
+ },
+ {
+  "id": "6503387382",
+  "name": "Haven - Bible Chat",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 340,
+  "hist": {
+   "1": 109,
+   "2": 34,
+   "3": 31,
+   "4": 31,
+   "5": 135
+  },
+  "low_new": 85,
+  "low_total": 136,
+  "low_share": 0.421
+ },
+ {
+  "id": "1638906106",
+  "name": "Tunesimo",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 379,
+  "hist": {
+   "1": 65,
+   "2": 37,
+   "3": 62,
+   "4": 92,
+   "5": 123
+  },
+  "low_new": 85,
+  "low_total": 148,
+  "low_share": 0.269
+ },
+ {
+  "id": "1091700242",
+  "name": "Gboard – the Google Keyboard",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 711,
+  "hist": {
+   "1": 100,
+   "2": 74,
+   "3": 103,
+   "4": 109,
+   "5": 325
+  },
+  "low_new": 85,
+  "low_total": 197,
+  "low_share": 0.245
+ },
+ {
+  "id": "1543140251",
+  "name": "TheNoor - Azan, Quran, Qiblah",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 211,
+  "hist": {
+   "1": 55,
+   "2": 38,
+   "3": 42,
+   "4": 43,
+   "5": 33
+  },
+  "low_new": 84,
+  "low_total": 106,
+  "low_share": 0.441
+ },
+ {
+  "id": "6447001239",
+  "name": "MyTunes : AI Music Generator",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 377,
+  "hist": {
+   "1": 171,
+   "2": 33,
+   "3": 31,
+   "4": 22,
+   "5": 120
+  },
+  "low_new": 84,
+  "low_total": 92,
+  "low_share": 0.541
+ },
+ {
+  "id": "750823886",
+  "name": "出会い - ワクワク（わくわく）- マッチングアプリ",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 191,
+  "hist": {
+   "1": 137,
+   "2": 5,
+   "3": 12,
+   "4": 8,
+   "5": 29
+  },
+  "low_new": 82,
+  "low_total": 111,
+  "low_share": 0.743
+ },
+ {
+  "id": "743974925",
+  "name": "PDF Expert: Editor & Reader",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 341,
+  "hist": {
+   "1": 117,
+   "2": 33,
+   "3": 39,
+   "4": 32,
+   "5": 120
+  },
+  "low_new": 81,
+  "low_total": 103,
+  "low_share": 0.44
+ },
+ {
+  "id": "324613447",
+  "name": "LastPass Password Manager",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 346,
+  "hist": {
+   "1": 140,
+   "2": 46,
+   "3": 33,
+   "4": 22,
+   "5": 105
+  },
+  "low_new": 79,
+  "low_total": 99,
+  "low_share": 0.538
+ },
+ {
+  "id": "623691968",
+  "name": "Unit Converter - Best Unit App",
+  "genre": "Travel",
+  "focus": [],
+  "fetched": 369,
+  "hist": {
+   "1": 70,
+   "2": 14,
+   "3": 22,
+   "4": 26,
+   "5": 237
+  },
+  "low_new": 76,
+  "low_total": 96,
+  "low_share": 0.228
+ },
+ {
+  "id": "1503128132",
+  "name": "GoodNovel - Booktok, Stories",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 571,
+  "hist": {
+   "1": 94,
+   "2": 16,
+   "3": 22,
+   "4": 60,
+   "5": 379
+  },
+  "low_new": 76,
+  "low_total": 390,
+  "low_share": 0.193
+ },
+ {
+  "id": "1230394683",
+  "name": "Photo Retouch-Object Removal",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 328,
+  "hist": {
+   "1": 107,
+   "2": 30,
+   "3": 28,
+   "4": 35,
+   "5": 128
+  },
+  "low_new": 76,
+  "low_total": 100,
+  "low_share": 0.418
+ },
+ {
+  "id": "1160172628",
+  "name": "夸克-AI旗舰应用",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 301,
+  "hist": {
+   "1": 120,
+   "2": 15,
+   "3": 18,
+   "4": 12,
+   "5": 136
+  },
+  "low_new": 76,
+  "low_total": 417,
+  "low_share": 0.449
+ },
+ {
+  "id": "1595390736",
+  "name": "Instinct: Casual Dating App",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 361,
+  "hist": {
+   "1": 113,
+   "2": 16,
+   "3": 13,
+   "4": 10,
+   "5": 209
+  },
+  "low_new": 74,
+  "low_total": 96,
+  "low_share": 0.357
+ },
+ {
+  "id": "414461255",
+  "name": "Vivino: Drink The Right Wine",
+  "genre": "Food & Drink",
+  "focus": [],
+  "fetched": 553,
+  "hist": {
+   "1": 114,
+   "2": 60,
+   "3": 48,
+   "4": 65,
+   "5": 266
+  },
+  "low_new": 74,
+  "low_total": 86,
+  "low_share": 0.315
+ },
+ {
+  "id": "6447763703",
+  "name": "ChatBox - AI Agent & Chatbot",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 338,
+  "hist": {
+   "1": 102,
+   "2": 22,
+   "3": 22,
+   "4": 26,
+   "5": 166
+  },
+  "low_new": 74,
+  "low_total": 98,
+  "low_share": 0.367
+ },
+ {
+  "id": "1074367771",
+  "name": "Welltory: Stress & Heart Rate",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 391,
+  "hist": {
+   "1": 86,
+   "2": 40,
+   "3": 41,
+   "4": 52,
+   "5": 172
+  },
+  "low_new": 74,
+  "low_total": 156,
+  "low_share": 0.322
+ },
+ {
+  "id": "340030725",
+  "name": "BILD News - Live Nachrichten",
+  "genre": "News",
+  "focus": [],
+  "fetched": 200,
+  "hist": {
+   "1": 60,
+   "2": 13,
+   "3": 8,
+   "4": 9,
+   "5": 110
+  },
+  "low_new": 73,
+  "low_total": 114,
+  "low_share": 0.365
+ },
+ {
+  "id": "515191813",
+  "name": "ローソン - お得なクーポンやポイントが貯まる",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 197,
+  "hist": {
+   "1": 115,
+   "2": 31,
+   "3": 27,
+   "4": 8,
+   "5": 16
+  },
+  "low_new": 73,
+  "low_total": 97,
+  "low_share": 0.741
+ },
+ {
+  "id": "1222515036",
+  "name": "Photo Tune - Photo Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 468,
+  "hist": {
+   "1": 135,
+   "2": 21,
+   "3": 29,
+   "4": 22,
+   "5": 261
+  },
+  "low_new": 72,
+  "low_total": 87,
+  "low_share": 0.333
+ },
+ {
+  "id": "694831622",
+  "name": "Invoice Simple: Invoice Maker",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 466,
+  "hist": {
+   "1": 138,
+   "2": 18,
+   "3": 30,
+   "4": 21,
+   "5": 259
+  },
+  "low_new": 71,
+  "low_total": 71,
+  "low_share": 0.335
+ },
+ {
+  "id": "1540719743",
+  "name": "Toonapp: AI Video & Toon Photo",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 380,
+  "hist": {
+   "1": 87,
+   "2": 19,
+   "3": 35,
+   "4": 36,
+   "5": 203
+  },
+  "low_new": 71,
+  "low_total": 71,
+  "low_share": 0.279
+ },
+ {
+  "id": "537070378",
+  "name": "Quran Pro · القران الكريم",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 669,
+  "hist": {
+   "1": 113,
+   "2": 27,
+   "3": 35,
+   "4": 56,
+   "5": 438
+  },
+  "low_new": 70,
+  "low_total": 90,
+  "low_share": 0.209
+ },
+ {
+  "id": "916985674",
+  "name": "ecobee by Generac",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 203,
+  "hist": {
+   "1": 79,
+   "2": 47,
+   "3": 32,
+   "4": 17,
+   "5": 28
+  },
+  "low_new": 70,
+  "low_total": 132,
+  "low_share": 0.621
+ },
+ {
+  "id": "449141888",
+  "name": "Untappd: Beer, Wine & Spirits",
+  "genre": "Food & Drink",
+  "focus": [],
+  "fetched": 386,
+  "hist": {
+   "1": 71,
+   "2": 21,
+   "3": 16,
+   "4": 56,
+   "5": 222
+  },
+  "low_new": 70,
+  "low_total": 137,
+  "low_share": 0.238
+ },
+ {
+  "id": "1105317682",
+  "name": "Aloha Browser – Private VPN",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 462,
+  "hist": {
+   "1": 74,
+   "2": 36,
+   "3": 40,
+   "4": 61,
+   "5": 251
+  },
+  "low_new": 70,
+  "low_total": 92,
+  "low_share": 0.238
+ },
+ {
+  "id": "395972146",
+  "name": "discovery+ | Stream TV Shows",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 615,
+  "hist": {
+   "1": 257,
+   "2": 67,
+   "3": 76,
+   "4": 59,
+   "5": 156
+  },
+  "low_new": 69,
+  "low_total": 73,
+  "low_share": 0.527
+ },
+ {
+  "id": "1394069110",
+  "name": "Zutobi: Permit & Driving Prep",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 330,
+  "hist": {
+   "1": 101,
+   "2": 23,
+   "3": 21,
+   "4": 22,
+   "5": 163
+  },
+  "low_new": 68,
+  "low_total": 96,
+  "low_share": 0.376
+ },
+ {
+  "id": "1439422220",
+  "name": "Universal TV Remote ·",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 265,
+  "hist": {
+   "1": 95,
+   "2": 15,
+   "3": 21,
+   "4": 31,
+   "5": 103
+  },
+  "low_new": 68,
+  "low_total": 121,
+  "low_share": 0.415
+ },
+ {
+  "id": "6499516431",
+  "name": "Water Eject ‒ Speaker Cleaner",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 260,
+  "hist": {
+   "1": 80,
+   "2": 10,
+   "3": 9,
+   "4": 12,
+   "5": 149
+  },
+  "low_new": 67,
+  "low_total": 71,
+  "low_share": 0.346
+ },
+ {
+  "id": "1534704608",
+  "name": "iScreen - Widgets & Wallpaper",
+  "genre": "Graphics & Design",
+  "focus": [],
+  "fetched": 369,
+  "hist": {
+   "1": 58,
+   "2": 26,
+   "3": 39,
+   "4": 75,
+   "5": 171
+  },
+  "low_new": 67,
+  "low_total": 282,
+  "low_share": 0.228
+ },
+ {
+  "id": "1569379048",
+  "name": "WeTransfer: Transfer Files",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 407,
+  "hist": {
+   "1": 97,
+   "2": 20,
+   "3": 16,
+   "4": 14,
+   "5": 260
+  },
+  "low_new": 67,
+  "low_total": 89,
+  "low_share": 0.287
+ },
+ {
+  "id": "597088068",
+  "name": "LINEマンガ",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 199,
+  "hist": {
+   "1": 88,
+   "2": 28,
+   "3": 28,
+   "4": 19,
+   "5": 36
+  },
+  "low_new": 66,
+  "low_total": 156,
+  "low_share": 0.583
+ },
+ {
+  "id": "6449603689",
+  "name": "Famefy: AI Live Stream & Fans",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 393,
+  "hist": {
+   "1": 60,
+   "2": 44,
+   "3": 66,
+   "4": 45,
+   "5": 178
+  },
+  "low_new": 65,
+  "low_total": 83,
+  "low_share": 0.265
+ },
+ {
+  "id": "549416492",
+  "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 198,
+  "hist": {
+   "1": 94,
+   "2": 27,
+   "3": 26,
+   "4": 23,
+   "5": 28
+  },
+  "low_new": 65,
+  "low_total": 97,
+  "low_share": 0.611
+ },
+ {
+  "id": "1641107226",
+  "name": "Widgetable: BFF on Your Screen",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 603,
+  "hist": {
+   "1": 80,
+   "2": 36,
+   "3": 61,
+   "4": 100,
+   "5": 326
+  },
+  "low_new": 65,
+  "low_total": 185,
+  "low_share": 0.192
+ },
+ {
+  "id": "1098618656",
+  "name": "Athan Pro: Prayer Times Azan",
+  "genre": "Utilities",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 640,
+  "hist": {
+   "1": 104,
+   "2": 32,
+   "3": 41,
+   "4": 46,
+   "5": 417
+  },
+  "low_new": 64,
+  "low_total": 67,
+  "low_share": 0.212
+ },
+ {
+  "id": "1492703474",
+  "name": "FireStick Remote Control",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 255,
+  "hist": {
+   "1": 110,
+   "2": 27,
+   "3": 25,
+   "4": 14,
+   "5": 79
+  },
+  "low_new": 64,
+  "low_total": 79,
+  "low_share": 0.537
+ },
+ {
+  "id": "1489944782",
+  "name": "InPulse - Heart Rate Monitor",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 307,
+  "hist": {
+   "1": 153,
+   "2": 16,
+   "3": 14,
+   "4": 20,
+   "5": 104
+  },
+  "low_new": 64,
+  "low_total": 74,
+  "low_share": 0.55
+ },
+ {
+  "id": "1175969205",
+  "name": "Pococha Live",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 197,
+  "hist": {
+   "1": 133,
+   "2": 10,
+   "3": 14,
+   "4": 8,
+   "5": 32
+  },
+  "low_new": 63,
+  "low_total": 88,
+  "low_share": 0.726
+ },
+ {
+  "id": "1191337894",
+  "name": "Photoleap: AI Photo Generator",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 342,
+  "hist": {
+   "1": 113,
+   "2": 32,
+   "3": 39,
+   "4": 43,
+   "5": 115
+  },
+  "low_new": 62,
+  "low_total": 67,
+  "low_share": 0.424
+ },
+ {
+  "id": "1442571346",
+  "name": "Hoop - make new friends",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 394,
+  "hist": {
+   "1": 82,
+   "2": 33,
+   "3": 61,
+   "4": 83,
+   "5": 135
+  },
+  "low_new": 61,
+  "low_total": 88,
+  "low_share": 0.292
+ },
+ {
+  "id": "1438388363",
+  "name": "Habit Tracker",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 393,
+  "hist": {
+   "1": 51,
+   "2": 13,
+   "3": 31,
+   "4": 53,
+   "5": 245
+  },
+  "low_new": 61,
+  "low_total": 124,
+  "low_share": 0.163
+ },
+ {
+  "id": "568839295",
+  "name": "Blinkist: Book Summaries Daily",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 337,
+  "hist": {
+   "1": 91,
+   "2": 33,
+   "3": 31,
+   "4": 36,
+   "5": 146
+  },
+  "low_new": 60,
+  "low_total": 68,
+  "low_share": 0.368
+ },
+ {
+  "id": "576649830",
+  "name": "InstaSize: AI Photo Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 348,
+  "hist": {
+   "1": 144,
+   "2": 32,
+   "3": 27,
+   "4": 18,
+   "5": 127
+  },
+  "low_new": 60,
+  "low_total": 90,
+  "low_share": 0.506
+ },
+ {
+  "id": "635966718",
+  "name": "Memrise: Language Learning App",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 391,
+  "hist": {
+   "1": 67,
+   "2": 35,
+   "3": 46,
+   "4": 80,
+   "5": 163
+  },
+  "low_new": 59,
+  "low_total": 76,
+  "low_share": 0.261
+ },
+ {
+  "id": "1255135442",
+  "name": "Videoleap: AI Video Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 295,
+  "hist": {
+   "1": 104,
+   "2": 37,
+   "3": 37,
+   "4": 37,
+   "5": 80
+  },
+  "low_new": 59,
+  "low_total": 77,
+  "low_share": 0.478
+ },
+ {
+  "id": "1503251395",
+  "name": "VPNIFY - Unlimited VPN",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 351,
+  "hist": {
+   "1": 76,
+   "2": 10,
+   "3": 22,
+   "4": 17,
+   "5": 226
+  },
+  "low_new": 58,
+  "low_total": 174,
+  "low_share": 0.245
+ },
+ {
+  "id": "6502377927",
+  "name": "StardustTV - Short Drama&Movie",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 458,
+  "hist": {
+   "1": 88,
+   "2": 23,
+   "3": 42,
+   "4": 38,
+   "5": 267
+  },
+  "low_new": 58,
+  "low_total": 77,
+  "low_share": 0.242
+ },
+ {
+  "id": "1041517543",
+  "name": "Fitbod: Workout & Gym Planner",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 392,
+  "hist": {
+   "1": 53,
+   "2": 18,
+   "3": 45,
+   "4": 63,
+   "5": 213
+  },
+  "low_new": 57,
+  "low_total": 108,
+  "low_share": 0.181
+ },
+ {
+  "id": "998411110",
+  "name": "Airbrush: Face Photo Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 615,
+  "hist": {
+   "1": 128,
+   "2": 26,
+   "3": 41,
+   "4": 56,
+   "5": 364
+  },
+  "low_new": 56,
+  "low_total": 264,
+  "low_share": 0.25
+ },
+ {
+  "id": "1358823008",
+  "name": "Flighty – Live Flight Tracker",
+  "genre": "Travel",
+  "focus": [],
+  "fetched": 389,
+  "hist": {
+   "1": 63,
+   "2": 27,
+   "3": 27,
+   "4": 42,
+   "5": 230
+  },
+  "low_new": 55,
+  "low_total": 105,
+  "low_share": 0.231
+ },
+ {
+  "id": "443369807",
+  "name": "VPN Hotspot Shield: Fast Proxy",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 730,
+  "hist": {
+   "1": 126,
+   "2": 44,
+   "3": 59,
+   "4": 66,
+   "5": 435
+  },
+  "low_new": 55,
+  "low_total": 73,
+  "low_share": 0.233
+ },
+ {
+  "id": "527588389",
+  "name": "GuitarTuna: Tune & Play Guitar",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 696,
+  "hist": {
+   "1": 83,
+   "2": 22,
+   "3": 29,
+   "4": 93,
+   "5": 469
+  },
+  "low_new": 55,
+  "low_total": 102,
+  "low_share": 0.151
+ },
+ {
+  "id": "444823469",
+  "name": "MATCH – Dating App",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 147,
+  "hist": {
+   "1": 91,
+   "2": 30,
+   "3": 14,
+   "4": 6,
+   "5": 6
+  },
+  "low_new": 53,
+  "low_total": 169,
+  "low_share": 0.823
+ },
+ {
+  "id": "1234939196",
+  "name": "WebNovel - Read Novels & Manga",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 337,
+  "hist": {
+   "1": 82,
+   "2": 38,
+   "3": 55,
+   "4": 47,
+   "5": 115
+  },
+  "low_new": 53,
+  "low_total": 163,
+  "low_share": 0.356
+ },
+ {
+  "id": "1527399597",
+  "name": "PlantIn: Plant Identifier・Care",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 338,
+  "hist": {
+   "1": 150,
+   "2": 18,
+   "3": 17,
+   "4": 16,
+   "5": 137
+  },
+  "low_new": 52,
+  "low_total": 65,
+  "low_share": 0.497
+ },
+ {
+  "id": "1348028646",
+  "name": "Translate Now - AI Translator",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 336,
+  "hist": {
+   "1": 89,
+   "2": 15,
+   "3": 28,
+   "4": 27,
+   "5": 177
+  },
+  "low_new": 52,
+  "low_total": 148,
+  "low_share": 0.31
+ },
+ {
+  "id": "904209370",
+  "name": "B612 AI Photo&Video Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 426,
+  "hist": {
+   "1": 127,
+   "2": 33,
+   "3": 40,
+   "4": 67,
+   "5": 159
+  },
+  "low_new": 52,
+  "low_total": 58,
+  "low_share": 0.376
+ },
+ {
+  "id": "404516121",
+  "name": "Weather⁺",
+  "genre": "Weather",
+  "focus": [],
+  "fetched": 324,
+  "hist": {
+   "1": 93,
+   "2": 28,
+   "3": 29,
+   "4": 28,
+   "5": 146
+  },
+  "low_new": 50,
+  "low_total": 50,
+  "low_share": 0.373
+ },
+ {
+  "id": "1039845801",
+  "name": "MyScreen - Live Wallpapers",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 396,
+  "hist": {
+   "1": 71,
+   "2": 28,
+   "3": 47,
+   "4": 65,
+   "5": 185
+  },
+  "low_new": 50,
+  "low_total": 80,
+  "low_share": 0.25
+ },
+ {
+  "id": "1053134780",
+  "name": "Molotov - TV en direct, replay",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 198,
+  "hist": {
+   "1": 33,
+   "2": 18,
+   "3": 12,
+   "4": 25,
+   "5": 110
+  },
+  "low_new": 48,
+  "low_total": 119,
+  "low_share": 0.258
+ },
+ {
+  "id": "1477440076",
+  "name": "Police Scanner: Fire Radio",
+  "genre": "News",
+  "focus": [],
+  "fetched": 189,
+  "hist": {
+   "1": 64,
+   "2": 11,
+   "3": 13,
+   "4": 11,
+   "5": 90
+  },
+  "low_new": 47,
+  "low_total": 47,
+  "low_share": 0.397
+ },
+ {
+  "id": "1583952894",
+  "name": "Fahlo Animal Tracker",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 470,
+  "hist": {
+   "1": 35,
+   "2": 24,
+   "3": 31,
+   "4": 74,
+   "5": 306
+  },
+  "low_new": 47,
+  "low_total": 79,
+  "low_share": 0.126
+ },
+ {
+  "id": "1216396545",
+  "name": "Storm Radar: Weather Tracker",
+  "genre": "Weather",
+  "focus": [],
+  "fetched": 335,
+  "hist": {
+   "1": 86,
+   "2": 29,
+   "3": 24,
+   "4": 22,
+   "5": 174
+  },
+  "low_new": 46,
+  "low_total": 78,
+  "low_share": 0.343
+ },
+ {
+  "id": "1634551626",
+  "name": "CoinSnap: Coin Identifier",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 353,
+  "hist": {
+   "1": 64,
+   "2": 16,
+   "3": 37,
+   "4": 56,
+   "5": 180
+  },
+  "low_new": 46,
+  "low_total": 75,
+  "low_share": 0.227
+ },
+ {
+  "id": "1193154948",
+  "name": "VPN 360: Fast & Secure Proxy",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 245,
+  "hist": {
+   "1": 80,
+   "2": 8,
+   "3": 8,
+   "4": 19,
+   "5": 130
+  },
+  "low_new": 45,
+  "low_total": 51,
+  "low_share": 0.359
+ },
+ {
+  "id": "1573101225",
+  "name": "LEGO® DUPLO® MARVEL",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 273,
+  "hist": {
+   "1": 74,
+   "2": 28,
+   "3": 24,
+   "4": 20,
+   "5": 127
+  },
+  "low_new": 45,
+  "low_total": 46,
+  "low_share": 0.374
+ },
+ {
+  "id": "736535961",
+  "name": "Coursera: Grow your career",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 348,
+  "hist": {
+   "1": 84,
+   "2": 46,
+   "3": 39,
+   "4": 40,
+   "5": 139
+  },
+  "low_new": 45,
+  "low_total": 74,
+  "low_share": 0.374
+ },
+ {
+  "id": "1668787639",
+  "name": "Chat AI: Ask Agent Anything",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 519,
+  "hist": {
+   "1": 59,
+   "2": 16,
+   "3": 16,
+   "4": 31,
+   "5": 397
+  },
+  "low_new": 45,
+  "low_total": 76,
+  "low_share": 0.145
+ },
+ {
+  "id": "6755536905",
+  "name": "FivePrayer - Pray on Time",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 445,
+  "hist": {
+   "1": 36,
+   "2": 8,
+   "3": 12,
+   "4": 37,
+   "5": 352
+  },
+  "low_new": 44,
+  "low_total": 48,
+  "low_share": 0.099
+ },
+ {
+  "id": "6449486871",
+  "name": "Question.AI-Math Calculator",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 311,
+  "hist": {
+   "1": 47,
+   "2": 14,
+   "3": 12,
+   "4": 38,
+   "5": 200
+  },
+  "low_new": 44,
+  "low_total": 56,
+  "low_share": 0.196
+ },
+ {
+  "id": "782746890",
+  "name": "Trucker Path: Truck GPS & Fuel",
+  "genre": "Navigation",
+  "focus": [],
+  "fetched": 196,
+  "hist": {
+   "1": 61,
+   "2": 17,
+   "3": 20,
+   "4": 21,
+   "5": 77
+  },
+  "low_new": 44,
+  "low_total": 82,
+  "low_share": 0.398
+ },
+ {
+  "id": "333710667",
+  "name": "Scanner Pro: Scan PDF Document",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 375,
+  "hist": {
+   "1": 50,
+   "2": 21,
+   "3": 17,
+   "4": 24,
+   "5": 263
+  },
+  "low_new": 43,
+  "low_total": 78,
+  "low_share": 0.189
+ },
+ {
+  "id": "1438312320",
+  "name": "Video Editor ·",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 280,
+  "hist": {
+   "1": 121,
+   "2": 39,
+   "3": 29,
+   "4": 28,
+   "5": 63
+  },
+  "low_new": 42,
+  "low_total": 42,
+  "low_share": 0.571
+ },
+ {
+  "id": "828256236",
+  "name": "Medium: Read & Write Stories",
+  "genre": "News",
+  "focus": [],
+  "fetched": 337,
+  "hist": {
+   "1": 71,
+   "2": 34,
+   "3": 36,
+   "4": 35,
+   "5": 161
+  },
+  "low_new": 42,
+  "low_total": 52,
+  "low_share": 0.312
+ },
+ {
+  "id": "1559479889",
+  "name": "Chat Smith: AI Chatbot & Agent",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 360,
+  "hist": {
+   "1": 68,
+   "2": 16,
+   "3": 16,
+   "4": 28,
+   "5": 232
+  },
+  "low_new": 41,
+  "low_total": 97,
+  "low_share": 0.233
+ },
+ {
+  "id": "475976577",
+  "name": "Perfect365: Face Makeup Editor",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 305,
+  "hist": {
+   "1": 95,
+   "2": 26,
+   "3": 12,
+   "4": 19,
+   "5": 153
+  },
+  "low_new": 41,
+  "low_total": 42,
+  "low_share": 0.397
+ },
+ {
+  "id": "1596550932",
+  "name": "NGL: ask me anything",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 524,
+  "hist": {
+   "1": 84,
+   "2": 26,
+   "3": 45,
+   "4": 52,
+   "5": 317
+  },
+  "low_new": 40,
+  "low_total": 105,
+  "low_share": 0.21
+ },
+ {
+  "id": "1469609343",
+  "name": "Paired: Couples & Relationship",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 323,
+  "hist": {
+   "1": 49,
+   "2": 33,
+   "3": 36,
+   "4": 45,
+   "5": 160
+  },
+  "low_new": 39,
+  "low_total": 56,
+  "low_share": 0.254
+ },
+ {
+  "id": "336435697",
+  "name": "imo-International Calls & Chat",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 501,
+  "hist": {
+   "1": 156,
+   "2": 55,
+   "3": 63,
+   "4": 43,
+   "5": 184
+  },
+  "low_new": 39,
+  "low_total": 54,
+  "low_share": 0.421
+ },
+ {
+  "id": "287734809",
+  "name": "Whitepages: People Search",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 193,
+  "hist": {
+   "1": 111,
+   "2": 11,
+   "3": 22,
+   "4": 9,
+   "5": 40
+  },
+  "low_new": 38,
+  "low_total": 38,
+  "low_share": 0.632
+ },
+ {
+  "id": "1367528046",
+  "name": "Care.com Caregiver: Find Jobs",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 198,
+  "hist": {
+   "1": 74,
+   "2": 14,
+   "3": 32,
+   "4": 18,
+   "5": 60
+  },
+  "low_new": 38,
+  "low_total": 65,
+  "low_share": 0.444
+ },
+ {
+  "id": "821068605",
+  "name": "Gaia: Streaming Consciousness",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 328,
+  "hist": {
+   "1": 61,
+   "2": 13,
+   "3": 20,
+   "4": 27,
+   "5": 207
+  },
+  "low_new": 36,
+  "low_total": 40,
+  "low_share": 0.226
+ },
+ {
+  "id": "1089836344",
+  "name": "LiveMe - Live Stream, Meet Me",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 278,
+  "hist": {
+   "1": 146,
+   "2": 18,
+   "3": 23,
+   "4": 16,
+   "5": 75
+  },
+  "low_new": 36,
+  "low_total": 38,
+  "low_share": 0.59
+ },
+ {
+  "id": "385758163",
+  "name": "Chegg Study - Homework Help",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 197,
+  "hist": {
+   "1": 127,
+   "2": 23,
+   "3": 12,
+   "4": 16,
+   "5": 19
+  },
+  "low_new": 35,
+  "low_total": 35,
+  "low_share": 0.761
+ },
+ {
+  "id": "892700751",
+  "name": "18Birdies: Golf GPS Tracker",
+  "genre": "Sports",
+  "focus": [],
+  "fetched": 340,
+  "hist": {
+   "1": 37,
+   "2": 29,
+   "3": 39,
+   "4": 40,
+   "5": 195
+  },
+  "low_new": 33,
+  "low_total": 37,
+  "low_share": 0.194
+ },
+ {
+  "id": "1190074407",
+  "name": "Nintendo Switch Parental Cont…",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 565,
+  "hist": {
+   "1": 118,
+   "2": 67,
+   "3": 84,
+   "4": 86,
+   "5": 210
+  },
+  "low_new": 33,
+  "low_total": 33,
+  "low_share": 0.327
+ },
+ {
+  "id": "1291247971",
+  "name": "MoboReader: Novels & Books",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 398,
+  "hist": {
+   "1": 31,
+   "2": 26,
+   "3": 67,
+   "4": 91,
+   "5": 183
+  },
+  "low_new": 33,
+  "low_total": 84,
+  "low_share": 0.143
+ },
+ {
+  "id": "1665672552",
+  "name": "Coin ID: Coin Value Identifier",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 209,
+  "hist": {
+   "1": 62,
+   "2": 14,
+   "3": 12,
+   "4": 21,
+   "5": 100
+  },
+  "low_new": 33,
+  "low_total": 37,
+  "low_share": 0.364
+ },
+ {
+  "id": "1151406354",
+  "name": "FaxFree: Send Fax From iPhone",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 238,
+  "hist": {
+   "1": 66,
+   "2": 9,
+   "3": 13,
+   "4": 16,
+   "5": 134
+  },
+  "low_new": 31,
+  "low_total": 84,
+  "low_share": 0.315
+ },
+ {
+  "id": "1143920524",
+  "name": "Poke Genie -Remote Raid IV PvP",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 391,
+  "hist": {
+   "1": 32,
+   "2": 12,
+   "3": 28,
+   "4": 48,
+   "5": 271
+  },
+  "low_new": 31,
+  "low_total": 60,
+  "low_share": 0.113
+ },
+ {
+  "id": "1247275033",
+  "name": "Unfold: Reels & Story Maker",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 282,
+  "hist": {
+   "1": 73,
+   "2": 42,
+   "3": 38,
+   "4": 38,
+   "5": 91
+  },
+  "low_new": 30,
+  "low_total": 32,
+  "low_share": 0.408
+ },
+ {
+  "id": "1446447749",
+  "name": "Muscle Booster Workout Tracker",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 388,
+  "hist": {
+   "1": 65,
+   "2": 24,
+   "3": 35,
+   "4": 46,
+   "5": 218
+  },
+  "low_new": 30,
+  "low_total": 109,
+  "low_share": 0.229
+ },
+ {
+  "id": "1048454034",
+  "name": "Gymverse: Gym Workout Planner",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 335,
+  "hist": {
+   "1": 38,
+   "2": 22,
+   "3": 29,
+   "4": 57,
+   "5": 189
+  },
+  "low_new": 29,
+  "low_total": 35,
+  "low_share": 0.179
+ },
+ {
+  "id": "552764013",
+  "name": "NASCAR MOBILE",
+  "genre": "Sports",
+  "focus": [],
+  "fetched": 255,
+  "hist": {
+   "1": 27,
+   "2": 21,
+   "3": 25,
+   "4": 27,
+   "5": 155
+  },
+  "low_new": 28,
+  "low_total": 31,
+  "low_share": 0.188
+ },
+ {
+  "id": "311035142",
+  "name": "TripIt: Travel Planner",
+  "genre": "Travel",
+  "focus": [],
+  "fetched": 333,
+  "hist": {
+   "1": 31,
+   "2": 14,
+   "3": 27,
+   "4": 37,
+   "5": 224
+  },
+  "low_new": 26,
+  "low_total": 37,
+  "low_share": 0.135
+ },
+ {
+  "id": "397599894",
+  "name": "The Atlantic Magazine",
+  "genre": "News",
+  "focus": [],
+  "fetched": 244,
+  "hist": {
+   "1": 48,
+   "2": 31,
+   "3": 32,
+   "4": 21,
+   "5": 112
+  },
+  "low_new": 26,
+  "low_total": 35,
+  "low_share": 0.324
+ },
+ {
+  "id": "1606911248",
+  "name": "Invoice Maker - Invoice Fly",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 286,
+  "hist": {
+   "1": 34,
+   "2": 3,
+   "3": 8,
+   "4": 24,
+   "5": 217
+  },
+  "low_new": 26,
+  "low_total": 40,
+  "low_share": 0.129
+ },
+ {
+  "id": "543577420",
+  "name": "PhotoGrid: Video Collage Maker",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 567,
+  "hist": {
+   "1": 54,
+   "2": 18,
+   "3": 20,
+   "4": 33,
+   "5": 442
+  },
+  "low_new": 25,
+  "low_total": 33,
+  "low_share": 0.127
+ },
+ {
+  "id": "450722833",
+  "name": "ibis Paint X",
+  "genre": "Graphics & Design",
+  "focus": [],
+  "fetched": 399,
+  "hist": {
+   "1": 20,
+   "2": 10,
+   "3": 21,
+   "4": 76,
+   "5": 272
+  },
+  "low_new": 25,
+  "low_total": 188,
+  "low_share": 0.075
+ },
+ {
+  "id": "379968583",
+  "name": "Busuu: Language Learning App",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 507,
+  "hist": {
+   "1": 25,
+   "2": 22,
+   "3": 45,
+   "4": 96,
+   "5": 319
+  },
+  "low_new": 25,
+  "low_total": 53,
+  "low_share": 0.093
+ },
+ {
+  "id": "672904239",
+  "name": "I Am Sober",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 339,
+  "hist": {
+   "1": 26,
+   "2": 18,
+   "3": 29,
+   "4": 39,
+   "5": 227
+  },
+  "low_new": 25,
+  "low_total": 45,
+  "low_share": 0.13
+ },
+ {
+  "id": "287529757",
+  "name": "Calorie Counter - MyNetDiary",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 386,
+  "hist": {
+   "1": 25,
+   "2": 13,
+   "3": 25,
+   "4": 33,
+   "5": 290
+  },
+  "low_new": 25,
+  "low_total": 57,
+  "low_share": 0.098
+ },
+ {
+  "id": "1458308488",
+  "name": "Freebie Alerts: Free Stuff App",
+  "genre": "Shopping",
+  "focus": [],
+  "fetched": 246,
+  "hist": {
+   "1": 34,
+   "2": 7,
+   "3": 18,
+   "4": 23,
+   "5": 164
+  },
+  "low_new": 25,
+  "low_total": 31,
+  "low_share": 0.167
+ },
+ {
+  "id": "336400266",
+  "name": "Logos Bible",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 311,
+  "hist": {
+   "1": 19,
+   "2": 17,
+   "3": 24,
+   "4": 37,
+   "5": 214
+  },
+  "low_new": 25,
+  "low_total": 65,
+  "low_share": 0.116
+ },
+ {
+  "id": "1062022008",
+  "name": "LumaFusion",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 412,
+  "hist": {
+   "1": 87,
+   "2": 23,
+   "3": 42,
+   "4": 74,
+   "5": 186
+  },
+  "low_new": 24,
+  "low_total": 53,
+  "low_share": 0.267
+ },
+ {
+  "id": "1004562049",
+  "name": "Edudi: 123 Kids Learning Games",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 212,
+  "hist": {
+   "1": 53,
+   "2": 16,
+   "3": 17,
+   "4": 18,
+   "5": 108
+  },
+  "low_new": 24,
+  "low_total": 24,
+  "low_share": 0.325
+ },
+ {
+  "id": "1164801111",
+  "name": "AutoSleep: Watch Sleep Tracker",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 550,
+  "hist": {
+   "1": 50,
+   "2": 15,
+   "3": 28,
+   "4": 57,
+   "5": 400
+  },
+  "low_new": 24,
+  "low_total": 121,
+  "low_share": 0.118
+ },
+ {
+  "id": "1613305778",
+  "name": "Quran 360: AlQuran English",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 309,
+  "hist": {
+   "1": 69,
+   "2": 18,
+   "3": 27,
+   "4": 21,
+   "5": 174
+  },
+  "low_new": 23,
+  "low_total": 27,
+  "low_share": 0.282
+ },
+ {
+  "id": "374050672",
+  "name": "Athkar - أذكار",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 705,
+  "hist": {
+   "1": 31,
+   "2": 6,
+   "3": 29,
+   "4": 47,
+   "5": 592
+  },
+  "low_new": 22,
+  "low_total": 31,
+  "low_share": 0.052
+ },
+ {
+  "id": "1006098149",
+  "name": "Islam360: Quran Hadith Qibla",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 676,
+  "hist": {
+   "1": 31,
+   "2": 9,
+   "3": 24,
+   "4": 43,
+   "5": 569
+  },
+  "low_new": 22,
+  "low_total": 29,
+  "low_share": 0.059
+ },
+ {
+  "id": "1465229429",
+  "name": "VPN : better faster Proxy VMP™",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 333,
+  "hist": {
+   "1": 40,
+   "2": 8,
+   "3": 19,
+   "4": 38,
+   "5": 228
+  },
+  "low_new": 21,
+  "low_total": 21,
+  "low_share": 0.144
+ },
+ {
+  "id": "1243410543",
+  "name": "Podcast App & Player - Castbox",
+  "genre": "News",
+  "focus": [],
+  "fetched": 309,
+  "hist": {
+   "1": 69,
+   "2": 29,
+   "3": 29,
+   "4": 33,
+   "5": 149
+  },
+  "low_new": 21,
+  "low_total": 22,
+  "low_share": 0.317
+ },
+ {
+  "id": "513850893",
+  "name": "DMV Genie: Permit Test 2026",
+  "genre": "Education",
+  "focus": [],
+  "fetched": 215,
+  "hist": {
+   "1": 25,
+   "2": 8,
+   "3": 11,
+   "4": 20,
+   "5": 151
+  },
+  "low_new": 21,
+  "low_total": 33,
+  "low_share": 0.153
+ },
+ {
+  "id": "437447439",
+  "name": "Azan Time Pro: Holy Quran",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 174,
+  "hist": {
+   "1": 35,
+   "2": 6,
+   "3": 8,
+   "4": 16,
+   "5": 109
+  },
+  "low_new": 20,
+  "low_total": 21,
+  "low_share": 0.236
+ },
+ {
+  "id": "738897668",
+  "name": "VivaVideo - Video Cut & Editor",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 345,
+  "hist": {
+   "1": 53,
+   "2": 21,
+   "3": 35,
+   "4": 35,
+   "5": 201
+  },
+  "low_new": 20,
+  "low_total": 23,
+  "low_share": 0.214
+ },
+ {
+  "id": "1099797635",
+  "name": "Radarbot: GPS Speed Cameras",
+  "genre": "Navigation",
+  "focus": [],
+  "fetched": 784,
+  "hist": {
+   "1": 42,
+   "2": 20,
+   "3": 44,
+   "4": 106,
+   "5": 572
+  },
+  "low_new": 20,
+  "low_total": 31,
+  "low_share": 0.079
+ },
+ {
+  "id": "1047649534",
+  "name": "iScanner - Scanner PDF",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 300,
+  "hist": {
+   "1": 35,
+   "2": 4,
+   "3": 3,
+   "4": 25,
+   "5": 233
+  },
+  "low_new": 19,
+  "low_total": 33,
+  "low_share": 0.13
+ },
+ {
+  "id": "749083919",
+  "name": "Weather Live° - Local Forecast",
+  "genre": "Weather",
+  "focus": [],
+  "fetched": 390,
+  "hist": {
+   "1": 64,
+   "2": 30,
+   "3": 33,
+   "4": 41,
+   "5": 222
+  },
+  "low_new": 19,
+  "low_total": 20,
+  "low_share": 0.241
+ },
+ {
+  "id": "1437038111",
+  "name": "Al Quran (Tafsir & by Word)",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 489,
+  "hist": {
+   "1": 20,
+   "2": 11,
+   "3": 27,
+   "4": 59,
+   "5": 372
+  },
+  "low_new": 18,
+  "low_total": 23,
+  "low_share": 0.063
+ },
+ {
+  "id": "6448849666",
+  "name": "Bible Chat: Daily Devotional",
+  "genre": "Reference",
+  "focus": [],
+  "fetched": 490,
+  "hist": {
+   "1": 13,
+   "2": 14,
+   "3": 13,
+   "4": 27,
+   "5": 423
+  },
+  "low_new": 18,
+  "low_total": 86,
+  "low_share": 0.055
+ },
+ {
+  "id": "547109049",
+  "name": "Yokee Karaoke – Start Singing",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 345,
+  "hist": {
+   "1": 44,
+   "2": 18,
+   "3": 49,
+   "4": 58,
+   "5": 176
+  },
+  "low_new": 18,
+  "low_total": 20,
+  "low_share": 0.18
+ },
+ {
+  "id": "706037876",
+  "name": "Ayah - Quran App",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 717,
+  "hist": {
+   "1": 23,
+   "2": 10,
+   "3": 14,
+   "4": 50,
+   "5": 620
+  },
+  "low_new": 17,
+  "low_total": 25,
+  "low_share": 0.046
+ },
+ {
+  "id": "627958823",
+  "name": "JusTalk - Video Chat & Calls",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 393,
+  "hist": {
+   "1": 18,
+   "2": 10,
+   "3": 35,
+   "4": 86,
+   "5": 244
+  },
+  "low_new": 17,
+  "low_total": 37,
+  "low_share": 0.071
+ },
+ {
+  "id": "545993260",
+  "name": "Weather & Radar",
+  "genre": "Weather",
+  "focus": [],
+  "fetched": 385,
+  "hist": {
+   "1": 25,
+   "2": 11,
+   "3": 15,
+   "4": 29,
+   "5": 305
+  },
+  "low_new": 17,
+  "low_total": 20,
+  "low_share": 0.094
+ },
+ {
+  "id": "451133186",
+  "name": "Quran Explorer",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 599,
+  "hist": {
+   "1": 19,
+   "2": 9,
+   "3": 13,
+   "4": 35,
+   "5": 523
+  },
+  "low_new": 16,
+  "low_total": 29,
+  "low_share": 0.047
+ },
+ {
+  "id": "1083248251",
+  "name": "White Noise Deep Sleep Sounds",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 328,
+  "hist": {
+   "1": 18,
+   "2": 8,
+   "3": 19,
+   "4": 32,
+   "5": 251
+  },
+  "low_new": 16,
+  "low_total": 20,
+  "low_share": 0.079
+ },
+ {
+  "id": "1399446592",
+  "name": "The Zeus Network",
+  "genre": "Entertainment",
+  "focus": [],
+  "fetched": 441,
+  "hist": {
+   "1": 24,
+   "2": 8,
+   "3": 23,
+   "4": 45,
+   "5": 341
+  },
+  "low_new": 15,
+  "low_total": 41,
+  "low_share": 0.073
+ },
+ {
+  "id": "1513988468",
+  "name": "Bend: Stretching & Flexibility",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 386,
+  "hist": {
+   "1": 19,
+   "2": 16,
+   "3": 18,
+   "4": 47,
+   "5": 286
+  },
+  "low_new": 15,
+  "low_total": 26,
+  "low_share": 0.091
+ },
+ {
+  "id": "1454509502",
+  "name": "Azkar - اذكار : Athan & Prayer",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 430,
+  "hist": {
+   "1": 22,
+   "2": 10,
+   "3": 23,
+   "4": 25,
+   "5": 350
+  },
+  "low_new": 14,
+  "low_total": 15,
+  "low_share": 0.074
+ },
+ {
+  "id": "688053463",
+  "name": "Moatheni: Muslim Prayer Times",
+  "genre": "Utilities",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 503,
+  "hist": {
+   "1": 38,
+   "2": 9,
+   "3": 21,
+   "4": 34,
+   "5": 401
+  },
+  "low_new": 14,
+  "low_total": 14,
+  "low_share": 0.093
+ },
+ {
+  "id": "1037595083",
+  "name": "StepsApp Pedometer",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 402,
+  "hist": {
+   "1": 10,
+   "2": 11,
+   "3": 18,
+   "4": 50,
+   "5": 313
+  },
+  "low_new": 14,
+  "low_total": 162,
+  "low_share": 0.052
+ },
+ {
+  "id": "1548135477",
+  "name": "TikSave - Save TikTok Video",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 273,
+  "hist": {
+   "1": 116,
+   "2": 14,
+   "3": 9,
+   "4": 7,
+   "5": 127
+  },
+  "low_new": 13,
+  "low_total": 13,
+  "low_share": 0.476
+ },
+ {
+  "id": "583009522",
+  "name": "CyberGhost: Safe & Private VPN",
+  "genre": "Productivity",
+  "focus": [],
+  "fetched": 392,
+  "hist": {
+   "1": 55,
+   "2": 16,
+   "3": 19,
+   "4": 31,
+   "5": 271
+  },
+  "low_new": 13,
+  "low_total": 21,
+  "low_share": 0.181
+ },
+ {
+  "id": "6742844814",
+  "name": "Jibreel: Learn Islam & Deen",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 79,
+  "hist": {
+   "1": 20,
+   "2": 4,
+   "3": 3,
+   "4": 2,
+   "5": 50
+  },
+  "low_new": 12,
+  "low_total": 13,
+  "low_share": 0.304
+ },
+ {
+  "id": "1380362212",
+  "name": "Galatea: Audio Stories & Books",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 442,
+  "hist": {
+   "1": 13,
+   "2": 21,
+   "3": 52,
+   "4": 138,
+   "5": 218
+  },
+  "low_new": 11,
+  "low_total": 48,
+  "low_share": 0.077
+ },
+ {
+  "id": "541534628",
+  "name": "أدعية وأذكار حصن المسلم",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 161,
+  "hist": {
+   "1": 38,
+   "2": 8,
+   "3": 14,
+   "4": 18,
+   "5": 83
+  },
+  "low_new": 10,
+  "low_total": 12,
+  "low_share": 0.286
+ },
+ {
+  "id": "1483923871",
+  "name": "Huda: Prayer Times & Al-Quran",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 206,
+  "hist": {
+   "1": 11,
+   "2": 6,
+   "3": 17,
+   "4": 18,
+   "5": 154
+  },
+  "low_new": 10,
+  "low_total": 10,
+  "low_share": 0.083
+ },
+ {
+  "id": "1447056625",
+  "name": "Namaz App: Learn Salah Prayer",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 351,
+  "hist": {
+   "1": 7,
+   "2": 6,
+   "3": 14,
+   "4": 19,
+   "5": 305
+  },
+  "low_new": 10,
+  "low_total": 11,
+  "low_share": 0.037
+ },
+ {
+  "id": "1205237896",
+  "name": "Running Trainer: Tracker&Coach",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 263,
+  "hist": {
+   "1": 27,
+   "2": 10,
+   "3": 18,
+   "4": 27,
+   "5": 181
+  },
+  "low_new": 10,
+  "low_total": 10,
+  "low_share": 0.141
+ },
+ {
+  "id": "813162815",
+  "name": "Azangoo",
+  "genre": "Utilities",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 302,
+  "hist": {
+   "1": 35,
+   "2": 6,
+   "3": 29,
+   "4": 24,
+   "5": 208
+  },
+  "low_new": 9,
+  "low_total": 9,
+  "low_share": 0.136
+ },
+ {
+  "id": "488575683",
+  "name": "FotMob - Soccer Live Scores",
+  "genre": "Sports",
+  "focus": [],
+  "fetched": 392,
+  "hist": {
+   "1": 11,
+   "2": 3,
+   "3": 23,
+   "4": 32,
+   "5": 323
+  },
+  "low_new": 9,
+  "low_total": 19,
+  "low_share": 0.036
+ },
+ {
+  "id": "285944183",
+  "name": "iQuran - القرآن الكريم",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 564,
+  "hist": {
+   "1": 13,
+   "2": 10,
+   "3": 33,
+   "4": 53,
+   "5": 455
+  },
+  "low_new": 8,
+  "low_total": 8,
+  "low_share": 0.041
+ },
+ {
+  "id": "366111277",
+  "name": "Quran Majeed Pro القرآن المجيد",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 483,
+  "hist": {
+   "1": 11,
+   "2": 4,
+   "3": 1,
+   "4": 28,
+   "5": 439
+  },
+  "low_new": 7,
+  "low_total": 10,
+  "low_share": 0.031
+ },
+ {
+  "id": "1477820240",
+  "name": "Repost+ for Instagram .",
+  "genre": "Social Networking",
+  "focus": [],
+  "fetched": 389,
+  "hist": {
+   "1": 14,
+   "2": 5,
+   "3": 8,
+   "4": 30,
+   "5": 332
+  },
+  "low_new": 7,
+  "low_total": 14,
+  "low_share": 0.049
+ },
+ {
+  "id": "319295332",
+  "name": "TuneIn Radio: Music & Sports",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 180,
+  "hist": {
+   "1": 56,
+   "2": 9,
+   "3": 14,
+   "4": 12,
+   "5": 89
+  },
+  "low_new": 7,
+  "low_total": 29,
+  "low_share": 0.361
+ },
+ {
+  "id": "454430015",
+  "name": "Dua & Azkar",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 588,
+  "hist": {
+   "1": 5,
+   "2": 2,
+   "3": 2,
+   "4": 30,
+   "5": 549
+  },
+  "low_new": 6,
+  "low_total": 7,
+  "low_share": 0.012
+ },
+ {
+  "id": "1231645389",
+  "name": "Qibla Finder, Qibla Compass AR",
+  "genre": "Navigation",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 278,
+  "hist": {
+   "1": 20,
+   "2": 4,
+   "3": 13,
+   "4": 15,
+   "5": 226
+  },
+  "low_new": 6,
+  "low_total": 11,
+  "low_share": 0.086
+ },
+ {
+  "id": "543090051",
+  "name": "ختمة Khatmah - مصحف،أذان،أذكار",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 607,
+  "hist": {
+   "1": 12,
+   "2": 3,
+   "3": 11,
+   "4": 29,
+   "5": 552
+  },
+  "low_new": 6,
+  "low_total": 8,
+  "low_share": 0.025
+ },
+ {
+  "id": "1099481888",
+  "name": "القرآن الهادي (اهل البيت)‏",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 455,
+  "hist": {
+   "1": 10,
+   "2": 2,
+   "3": 4,
+   "4": 12,
+   "5": 427
+  },
+  "low_new": 5,
+  "low_total": 5,
+  "low_share": 0.026
+ },
+ {
+  "id": "1218908576",
+  "name": "Momentum Smart Home",
+  "genre": "Lifestyle",
+  "focus": [],
+  "fetched": 146,
+  "hist": {
+   "1": 43,
+   "2": 19,
+   "3": 13,
+   "4": 10,
+   "5": 61
+  },
+  "low_new": 4,
+  "low_total": 4,
+  "low_share": 0.425
+ },
+ {
+  "id": "595563753",
+  "name": "Tiny Scanner - PDF Scanner App",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 396,
+  "hist": {
+   "1": 19,
+   "2": 16,
+   "3": 8,
+   "4": 21,
+   "5": 332
+  },
+  "low_new": 4,
+  "low_total": 9,
+  "low_share": 0.088
+ },
+ {
+  "id": "1135852751",
+  "name": "اذكار الصباح والمساء - بدون نت",
+  "genre": "Music",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 40,
+  "hist": {
+   "1": 5,
+   "2": 2,
+   "3": 1,
+   "4": 5,
+   "5": 27
+  },
+  "low_new": 3,
+  "low_total": 3,
+  "low_share": 0.175
+ },
+ {
+  "id": "590004918",
+  "name": "iman Pro - Prayer Time & Qibla",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 256,
+  "hist": {
+   "1": 6,
+   "2": 3,
+   "3": 24,
+   "4": 26,
+   "5": 197
+  },
+  "low_new": 3,
+  "low_total": 4,
+  "low_share": 0.035
+ },
+ {
+  "id": "1441797808",
+  "name": "Screen Mirroring + Chromecast",
+  "genre": "Utilities",
+  "focus": [],
+  "fetched": 266,
+  "hist": {
+   "1": 145,
+   "2": 18,
+   "3": 21,
+   "4": 24,
+   "5": 58
+  },
+  "low_new": 3,
+  "low_total": 3,
+  "low_share": 0.613
+ },
+ {
+  "id": "730712409",
+  "name": "ProCam - Pro Camera",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 152,
+  "hist": {
+   "1": 23,
+   "2": 2,
+   "3": 5,
+   "4": 13,
+   "5": 109
+  },
+  "low_new": 3,
+  "low_total": 13,
+  "low_share": 0.164
+ },
+ {
+  "id": "301048982",
+  "name": "iAzkar - آي أذكار",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 504,
+  "hist": {
+   "1": 4,
+   "2": 4,
+   "3": 13,
+   "4": 32,
+   "5": 451
+  },
+  "low_new": 1,
+  "low_total": 1,
+  "low_share": 0.016
+ },
+ {
+  "id": "578547597",
+  "name": "Hadith حديث‎ - Sahih Bukhari",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 185,
+  "hist": {
+   "1": 17,
+   "2": 7,
+   "3": 16,
+   "4": 20,
+   "5": 125
+  },
+  "low_new": 1,
+  "low_total": 1,
+  "low_share": 0.13
+ },
+ {
+  "id": "1080688201",
+  "name": "Mecca Compass: Qibla Finder",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 67,
+  "hist": {
+   "1": 19,
+   "2": 2,
+   "3": 0,
+   "4": 2,
+   "5": 44
+  },
+  "low_new": 1,
+  "low_total": 1,
+  "low_share": 0.313
+ },
+ {
+  "id": "1561598617",
+  "name": "Dhikr & Dua - ذكر و دعاء",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 501,
+  "hist": {
+   "1": 3,
+   "2": 1,
+   "3": 3,
+   "4": 25,
+   "5": 469
+  },
+  "low_new": 1,
+  "low_total": 1,
+  "low_share": 0.008
+ },
+ {
+  "id": "1132540381",
+  "name": "La Biblia Reina Valera Español",
+  "genre": "Book",
+  "focus": [],
+  "fetched": 210,
+  "hist": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 5,
+   "5": 201
+  },
+  "low_new": 1,
+  "low_total": 1,
+  "low_share": 0.01
+ },
+ {
+  "id": "1487651122",
+  "name": "وذكِر",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 43,
+  "hist": {
+   "1": 2,
+   "2": 0,
+   "3": 0,
+   "4": 4,
+   "5": 37
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.047
+ },
+ {
+  "id": "880012069",
+  "name": "القرآن الكريم منبه الصلاة و القبلة و قراء المعيقلي",
+  "genre": "Reference",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 183,
+  "hist": {
+   "1": 3,
+   "2": 4,
+   "3": 1,
+   "4": 9,
+   "5": 166
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.038
+ },
+ {
+  "id": "1331933253",
+  "name": "Dulook DXB",
+  "genre": "Lifestyle",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 201,
+  "hist": {
+   "1": 1,
+   "2": 0,
+   "3": 7,
+   "4": 14,
+   "5": 179
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.005
+ },
+ {
+  "id": "1466597208",
+  "name": "مصحف التدبر | القرآن الكريم",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 46,
+  "hist": {
+   "1": 0,
+   "2": 1,
+   "3": 3,
+   "4": 1,
+   "5": 41
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.022
+ },
+ {
+  "id": "1185778856",
+  "name": "Alquran Alkareem-القرآن الكريم",
+  "genre": "Book",
+  "focus": [
+   "islamic"
+  ],
+  "fetched": 136,
+  "hist": {
+   "1": 9,
+   "2": 2,
+   "3": 7,
+   "4": 11,
+   "5": 107
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.081
+ },
+ {
+  "id": "443646748",
+  "name": "Fitness Buddy+ Workout Trainer",
+  "genre": "Health & Fitness",
+  "focus": [],
+  "fetched": 8,
+  "hist": {
+   "1": 2,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 5
+  },
+  "low_new": 0,
+  "low_total": 6,
+  "low_share": 0.25
+ },
+ {
+  "id": "955687901",
+  "name": "kirakira+",
+  "genre": "Photo & Video",
+  "focus": [],
+  "fetched": 3,
+  "hist": {
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 1,
+   "5": 1
+  },
+  "low_new": 0,
+  "low_total": 1,
+  "low_share": 0.333
+ },
+ {
+  "id": "342548956",
+  "name": "TurboScan™ Pro: PDF scanner",
+  "genre": "Business",
+  "focus": [],
+  "fetched": 16,
+  "hist": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 15
+  },
+  "low_new": 0,
+  "low_total": 1,
+  "low_share": 0.0
+ },
+ {
+  "id": "474286241",
+  "name": "WeDrum: Drum Games, Real Drums",
+  "genre": "Music",
+  "focus": [],
+  "fetched": 275,
+  "hist": {
+   "1": 109,
+   "2": 33,
+   "3": 32,
+   "4": 17,
+   "5": 84
+  },
+  "low_new": 0,
+  "low_total": 0,
+  "low_share": 0.516
+ }
+]

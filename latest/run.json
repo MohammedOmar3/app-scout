@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-26",
+ "mode": "daily",
+ "status": "ok",
+ "finished": "2026-12-26T01:24:19+00:00",
+ "plan_minutes": 12.0,
+ "phase_minutes": {
+  "charts": 6.2,
+  "focus+lookup": 5.8
+ },
+ "partial": true,
+ "category_storefronts_today": [
+  "us",
+  "gb",
+  "cg",
+  "ga",
+  "bj",
+  "bf",
+  "ml",
+  "ne",
+  "td",
+  "mr"
+ ],
+ "feeds": {
+  "free/genre": {
+   "ok": 44,
+   "empty": 0,
+   "skipped": 176
+  },
+  "grossing/genre": {
+   "ok": 44,
+   "empty": 0,
+   "skipped": 176
+  },
+  "free": {
+   "ok": 119,
+   "empty": 49,
+   "skipped": 6
+  },
+  "paid": {
+   "ok": 119,
+   "empty": 49,
+   "skipped": 6
+  },
+  "grossing": {
+   "ok": 119,
+   "empty": 48,
+   "skipped": 7
+  }
+ },
+ "unique_chart_apps": 13029,
+ "eligible_candidates": 8164,
+ "carried_candidates": 2461,
+ "targets": null,
+ "terms": null,
+ "queued": 250,
+ "shards": 3,
+ "shards_missing": [],
+ "shards_detail": [
+  {
+   "shard": 0,
+   "apps_queued": 84,
+   "apps_scanned": 83,
+   "reviews_fetched": 31023,
+   "blocked": false,
+   "block_reason": "",
+   "cooldowns": 0,
+   "hit_deadline": false,
+   "minutes": 8.3,
+   "requests": 836,
+   "failures": 0
+  },
+  {
+   "shard": 1,
+   "apps_queued": 83,
+   "apps_scanned": 82,
+   "reviews_fetched": 34816,
+   "blocked": false,
+   "block_reason": "",
+   "cooldowns": 0,
+   "hit_deadline": false,
+   "minutes": 8.4,
+   "requests": 849,
+   "failures": 0
+  },
+  {
+   "shard": 2,
+   "apps_queued": 83,
+   "apps_scanned": 83,
+   "reviews_fetched": 33939,
+   "blocked": false,
+   "block_reason": "",
+   "cooldowns": 0,
+   "hit_deadline": false,
+   "minutes": 8.5,
+   "requests": 847,
+   "failures": 0
+  }
+ ],
+ "apps_scanned": 248,
+ "reviews_fetched": 99778,
+ "low_star_kept": 18976,
+ "review_files": 2974,
+ "requests": 3250,
+ "failures": 143,
+ "http_status": {
+  "chart-legacy 200": 448,
+  "chart-legacy 403": 143,
+  "breaker cooldown-1": 1,
+  "breaker blocked": 1,
+  "focus-islamic 200": 68,
+  "lookup 200": 59,
+  "lookup skipped-deadline": 15,
+  "canary 200": 3,
+  "canary ok": 3,
+  "reviews 200": 2529,
+  "reviews mostrecent p1 ok": 723,
+  "reviews mostrecent p2 ok": 406,
+  "reviews mosthelpful p1 ok": 720,
+  "reviews mosthelpful p2 ok": 594,
+  "reviews mostrecent p1 empty": 79,
+  "reviews mosthelpful p1 empty": 3,
+  "reviews mostrecent p2 empty": 2,
+  "reviews mosthelpful p2 empty": 2
+ },
+ "error_samples": [],
+ "log": [
+  "[01:09:10] charts: 962 feeds, 12106 unique apps, category storefronts today: us,gb,cg,ga,bj,bf,ml,ne,td,mr",
+  "[01:09:10] charts: stopped early (time budget or 403 breaker) - continuing with what we have",
+  "[01:11:59] focus 'islamic': 970 apps found by search",
+  "[01:14:58] lookup: 5477 needed, 312 not in US store, cache size 54843",
+  "[01:14:59] plan: 8164 candidates (2461 carried over), queue 250 (40 focus)",
+  "[01:15:21] shard 0/3: 84 apps",
+  "[01:15:21] shard 0: canary ok",
+  "[01:15:36] shard 1/3: 83 apps",
+  "[01:15:36] shard 1: canary ok",
+  "[01:15:20] shard 2/3: 83 apps",
+  "[01:15:21] shard 2: canary ok"
+ ],
+ "health": {
+  "level": "OK",
+  "reasons": []
+ }
+}
